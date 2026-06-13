@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "seeddelight",
+	"version": "${version}",
+	"name": "Seed Delight Renewed",
+	"description": "A maintained fork of Seed Delight — adds seed-based foods for Farmer's Delight, including acorn, pinecone, sunflower seed, rosehip, and cherry dishes. Updated to 1.20.1 with bug fixes.",
+	"authors": [
+		"EmpireWarrior",
+		"PartheliaSieboldii (original)"
+	],
+	"contact": {
+		"sources": "https://github.com/HiedaCamellia/SeedDelight"
+	},
+	"license": "LGPL-3.0",
+	"icon": "assets/seeddelight/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"net.empire.seeddelightrenewed.SeedDelightRenewed"
+		],
+		"client": [
+			"net.empire.seeddelightrenewed.SeedDelightRenewedClient"
+		]
+	},
+	"mixins": [
+		"seed-delight-renewed.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*",
+		"farmersdelight": "*"
+	}
+}

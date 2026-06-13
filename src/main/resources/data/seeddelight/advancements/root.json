@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:acorn" },
+    "title": { "translate": "advancements.seeddelight.root.title" },
+    "description": { "translate": "advancements.seeddelight.root.description" },
+    "background": "minecraft:textures/block/oak_leaves.png",
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "criteria": {
+    "get_acorn": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["seeddelight:acorn"] }] }
+    }
+  }
+}

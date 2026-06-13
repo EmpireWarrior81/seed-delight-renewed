@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "seeddelight:cherry_crate"
+    }
+  ],
+  "result": {
+    "item": "seeddelight:cherry",
+    "count": 9
+  }
+}

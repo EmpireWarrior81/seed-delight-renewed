@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:rosehip_pie" },
+    "title": { "translate": "advancements.seeddelight.forest_baker.title" },
+    "description": { "translate": "advancements.seeddelight.forest_baker.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:rose_of_the_wild",
+  "criteria": {
+    "eat_pie": {
+      "trigger": "minecraft:consume_item",
+      "conditions": { "item": { "items": ["seeddelight:rosehip_pie_slice"] } }
+    }
+  }
+}

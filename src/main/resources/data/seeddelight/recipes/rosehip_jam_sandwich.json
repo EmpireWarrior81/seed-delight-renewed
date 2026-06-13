@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "tag": "c:bread"
+    },
+    {
+      "item": "seeddelight:rosehip_jam_jar"
+    },
+    {
+      "tag": "c:bread"
+    }
+  ],
+  "result": {
+    "item": "seeddelight:rosehip_jam_sandwich",
+    "count": 2
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "parent": "seeddelight:custom/rosehip_pie_slice2",
+  "textures": {
+    "all": "seeddelight:block/pie_side",
+    "particle": "seeddelight:block/pie_side",
+    "4": "seeddelight:block/pie_side",
+    "5": "seeddelight:block/rosehip_pie_inner",
+    "6": "seeddelight:block/rosehip_pie_top",
+    "7": "seeddelight:block/pie_bottom"
+  },
+  "render_type": "solid"
+}

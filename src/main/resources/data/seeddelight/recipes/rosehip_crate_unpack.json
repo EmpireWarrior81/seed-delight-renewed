@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "seeddelight:rosehip_crate"
+    }
+  ],
+  "result": {
+    "item": "seeddelight:rosehip",
+    "count": 9
+  }
+}

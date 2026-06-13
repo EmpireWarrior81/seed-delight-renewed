@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:rosehip_tea" },
+    "title": { "translate": "advancements.seeddelight.soothing_cup.title" },
+    "description": { "translate": "advancements.seeddelight.soothing_cup.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:rose_of_the_wild",
+  "criteria": {
+    "drink_tea": {
+      "trigger": "minecraft:consume_item",
+      "conditions": { "item": { "items": ["seeddelight:rosehip_tea"] } }
+    }
+  }
+}

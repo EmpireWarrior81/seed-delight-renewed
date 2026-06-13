@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:pinenut_with_meatballs" },
+    "title": { "translate": "advancements.seeddelight.pine_feast.title" },
+    "description": { "translate": "advancements.seeddelight.pine_feast.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:pine_harvest",
+  "criteria": {
+    "eat_meatballs": {
+      "trigger": "minecraft:consume_item",
+      "conditions": { "item": { "items": ["seeddelight:pinenut_with_meatballs"] } }
+    }
+  }
+}

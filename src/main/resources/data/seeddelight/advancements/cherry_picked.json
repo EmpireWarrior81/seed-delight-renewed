@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:cherry" },
+    "title": { "translate": "advancements.seeddelight.cherry_picked.title" },
+    "description": { "translate": "advancements.seeddelight.cherry_picked.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:root",
+  "criteria": {
+    "get_cherry": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["seeddelight:cherry"] }] }
+    }
+  }
+}

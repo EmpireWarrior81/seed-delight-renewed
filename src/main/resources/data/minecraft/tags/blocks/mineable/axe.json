@@ -1,0 +1,9 @@
+{
+  "replace": false,
+  "values": [
+    "seeddelight:acorn_bag",
+    "seeddelight:pinecone_bag",
+    "seeddelight:rosehip_crate",
+    "seeddelight:cherry_crate"
+  ]
+}

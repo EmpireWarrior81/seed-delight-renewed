@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:acorn_tofu" },
+    "title": { "translate": "advancements.seeddelight.silken_tofu.title" },
+    "description": { "translate": "advancements.seeddelight.silken_tofu.description" },
+    "frame": "goal",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:crack_the_acorn",
+  "criteria": {
+    "eat_tofu": {
+      "trigger": "minecraft:consume_item",
+      "conditions": { "item": { "items": ["seeddelight:acorn_tofu"] } }
+    }
+  }
+}

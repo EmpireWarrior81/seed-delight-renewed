@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:pinecone" },
+    "title": { "translate": "advancements.seeddelight.pine_harvest.title" },
+    "description": { "translate": "advancements.seeddelight.pine_harvest.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:root",
+  "criteria": {
+    "get_pinecone": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["seeddelight:pinecone"] }] }
+    }
+  }
+}

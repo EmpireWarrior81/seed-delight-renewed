@@ -1,0 +1,17 @@
+{
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "minecraft:cherry_sapling"
+    }
+  ],
+  "result": [
+    {
+      "count": 1,
+      "item": "seeddelight:cherry"
+    }
+  ],
+  "tool": {
+    "tag": "c:tools/knives"
+  }
+}

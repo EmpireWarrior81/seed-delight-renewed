@@ -1,0 +1,18 @@
+﻿{
+  "display": {
+    "icon": { "item": "seeddelight:acorn_kernel" },
+    "title": { "translate": "advancements.seeddelight.crack_the_acorn.title" },
+    "description": { "translate": "advancements.seeddelight.crack_the_acorn.description" },
+    "frame": "task",
+    "show_toast": true,
+    "announce_to_chat": true,
+    "hidden": false
+  },
+  "parent": "seeddelight:root",
+  "criteria": {
+    "get_kernel": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": { "items": [{ "items": ["seeddelight:acorn_kernel"] }] }
+    }
+  }
+}
